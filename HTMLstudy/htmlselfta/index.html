@@ -66,6 +66,15 @@
 
      <h3>Contact Me</h3>
      <form>
+      <label for="subject">Subject:</label>
+
+     <select id="subject" name="subject">
+      <option value="general" selected>general question</option>
+      <option value="suggestion">suggestion</option>
+      <option value="bug">bug report</option>
+      <option value="other">Other issues</option>
+     </select>
+
       <label for="name">name:</label>
       <input type="text" id="name" name="name" placeholder="enter your name" required>
           
@@ -78,5 +87,29 @@
       <button type="submit">submit</button>
      </form>
 
+     <h3>Research form</h3>
+     <form>
+     <fieldset>
+     <legend>What languages do you prefer study?</legend>
+     <input type="radio" id="HTML" name="Language" value="HTML">
+     <label for="HTML">HTML</label>
+
+     <input type="radio" id="CSS" name="Language" value="CSS">
+     <label for="CSS">CSS</label>
+
+     <input type="radio" id="JS" name="Language" value="JS">
+     <label for="JS">JS</label>
+
+     <p>What languages do you want learn?</p>
+     <input type="checkbox" id="HTMLcbox" name="Language" value="HTML">
+     <label for="HTML">HTML</label>
+
+     <input type="checkbox" id="CSScbox" name="Language" value="CSS">
+     <label for="CSS">CSS</label>
+
+     <input type="checkbox" id="JScbox" name="Language" value="JS">
+     <label for="JS">JS</label>
+     </fieldset>
+     </form>
   </body>
 </html>
